@@ -1,0 +1,19 @@
+{
+  "name": "youtube-tag-budget",
+  "version": "1.0.0",
+  "description": "Exact quote-aware 500-character budget calculator and packer for YouTube Studio video tags.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "youtube",
+    "youtube-tags",
+    "youtube-seo",
+    "character-counter",
+    "creator-tools"
+  ],
+  "homepage": "https://youtube-tag-generator.com/youtube-tag-counter/",
+  "license": "MIT"
+}
